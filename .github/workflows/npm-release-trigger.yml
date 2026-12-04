@@ -4,14 +4,22 @@ on:
   push:
     branches: [master]
 
-permissions:
-  contents: write
-  pull-requests: write
-  id-token: write
-  attestations: write # the attest job stores build provenance attestations
+permissions: {}
 
 jobs:
   release:
+    permissions:
+      contents: write
+      pull-requests: write
+      # The called workflow's jobs each narrow these further. `id-token` is used
+      # only by `publish` (and `snapshot`) for npm OIDC trusted publishing; the
+      # `publish` job also needs a protected `npm-publish` environment in this
+      # repository.
+      id-token: write # required for npm OIDC trusted publishing
+      attestations: write # build provenance attestations in the called release workflow
+      # The shared workflow's publish-environment preflight reads the `npm-publish`
+      # environment's protection rules, which needs Actions read on a private repository.
+      actions: read
     uses: 0xPolygon/pipelines/.github/workflows/apps-npm-release.yml@main
     secrets:
       CHANGESET_RELEASE_BOT_APP_ID: ${{ secrets.CHANGESET_RELEASE_BOT_APP_ID }}

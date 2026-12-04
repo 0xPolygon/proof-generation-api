@@ -11,13 +11,15 @@ on:
         required: true
         type: string
 
-permissions:
-  contents: read
-  id-token: write
+permissions: {}
 
 jobs:
   test:
     runs-on: ubuntu-latest
+    permissions:
+      # `id-token` is granted to `release` only; add it here only if a step in
+      # this job authenticates to a cloud.
+      contents: read
     env:
       # RPC URLs required by the service at runtime and during tests.
       # All four use the eRPC client token. AMOY_RPC previously pointed at the
@@ -35,7 +37,7 @@ jobs:
       should_build: ${{ steps.docker-test.outputs.should_build }}
     steps:
       - id: docker-test
-        uses: 0xPolygon/pipelines/.github/actions/docker-test@main
+        uses: 0xPolygon/pipelines/.github/actions/docker-test@008d93fce3af3bc2528955a7f19e050294eb5501 # main
         with:
           tag: ${{ inputs.tag || '' }}
           test_vars: AMOY_RPC ETHEREUM_RPC MATIC_RPC SEPOLIA_RPC
@@ -43,6 +45,9 @@ jobs:
   release:
     needs: test
     if: needs.test.outputs.should_build == 'true'
+    permissions:
+      contents: read
+      id-token: write
     uses: 0xPolygon/pipelines/.github/workflows/apps-docker-release.yml@main
     with:
       image_name: ${{ needs.test.outputs.image_name }}
