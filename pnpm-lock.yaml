@@ -12,14 +12,14 @@ importers:
         specifier: ^8.4.1
         version: 8.4.2(zod@4.3.6)
       '@polygonlabs/logger':
-        specifier: ^4.0.0
-        version: 4.0.0(@polygonlabs/verror@1.2.0)(@sentry/node@10.41.0)(pino-pretty@13.1.3)
+        specifier: ^4.0.1
+        version: 4.0.1(@polygonlabs/verror@1.2.2)(@sentry/node@10.41.0)(pino-pretty@13.1.3)
       '@polygonlabs/maticjs':
-        specifier: ^4.0.0
-        version: 4.0.0(ethers@5.8.0)
+        specifier: ^4.1.0
+        version: 4.1.0(ethers@5.8.0)
       '@polygonlabs/verror':
-        specifier: ^1.2.0
-        version: 1.2.0
+        specifier: ^1.2.2
+        version: 1.2.2
       '@scalar/express-api-reference':
         specifier: ^0.8.45
         version: 0.8.46
@@ -892,10 +892,10 @@ packages:
       typescript:
         optional: true
 
-  '@polygonlabs/logger@4.0.0':
-    resolution: {integrity: sha512-Qg1rsYHc0rMx6e1LtrkoiofDIEhYAI64qDF36d83he6JR0dEnru+zz+WiizpHdXrXB9YgK76bgb9y1OMwgSTfw==}
+  '@polygonlabs/logger@4.0.1':
+    resolution: {integrity: sha512-CYhKP5r9wJa+tM5Nb3nWJb6a8+sIupuqi1+54avJdJ5NBqEBfTTtCsQmatqk976L45jmOC7wkaWictS9wJT1yQ==}
     peerDependencies:
-      '@polygonlabs/verror': '>=1.2.0'
+      '@polygonlabs/verror': '>=1.2.2'
       '@sentry/node': '>=8.0.0'
       pino-pretty: '>=13.0.0'
     peerDependenciesMeta:
@@ -904,8 +904,8 @@ packages:
       pino-pretty:
         optional: true
 
-  '@polygonlabs/maticjs@4.0.0':
-    resolution: {integrity: sha512-honzVnsOFEvOSvZy1+Wq/j98kfBSlgZrxIAYVMGn8TQpBBJNJRpYvpUcgncsd9rpeao8e3ydSEfPtp1gk0Y3Dg==}
+  '@polygonlabs/maticjs@4.1.0':
+    resolution: {integrity: sha512-bZidSjjcpUuQD1SiqnlkZFcic3SNBV3GbSUl7wjge06G8NU3gZqal/mzoSMv/+fdSvVYx81hO4DOuzZOa9Ls9g==}
     engines: {node: '>=22.12'}
     peerDependencies:
       ethers: ^5.6.0 || ^6.0.0
@@ -916,8 +916,8 @@ packages:
       viem:
         optional: true
 
-  '@polygonlabs/verror@1.2.0':
-    resolution: {integrity: sha512-18DJVDTefFKyxhbJW/BtdCqLnU1go7np2vzWYHUHll9nP93OgTDxvenIQEVKOEJq4L/j0sFXb7f74biwht/ToQ==}
+  '@polygonlabs/verror@1.2.2':
+    resolution: {integrity: sha512-S5ZGpNUNSWkj+ToEUPSWcQRwPNNDhKTAOx/FxGoRBOYQAMr/pLv7W+Bjmo/pLJmCyMdprCap/kPGtZqGb9It6Q==}
 
   '@prisma/instrumentation@7.2.0':
     resolution: {integrity: sha512-Rh9Z4x5kEj1OdARd7U18AtVrnL6rmLSI0qYShaB4W7Wx5BKbgzndWF+QnuzMb7GLfVdlT5aYCXoPQVYuYtVu0g==}
@@ -4527,26 +4527,26 @@ snapshots:
       - eslint-plugin-import
       - supports-color
 
-  '@polygonlabs/logger@4.0.0(@polygonlabs/verror@1.2.0)(@sentry/node@10.41.0)(pino-pretty@13.1.3)':
+  '@polygonlabs/logger@4.0.1(@polygonlabs/verror@1.2.2)(@sentry/node@10.41.0)(pino-pretty@13.1.3)':
     dependencies:
-      '@polygonlabs/verror': 1.2.0
+      '@polygonlabs/verror': 1.2.2
       pino: 10.3.1
     optionalDependencies:
       '@sentry/node': 10.41.0
       pino-pretty: 13.1.3
 
-  '@polygonlabs/maticjs@4.0.0(ethers@5.8.0)':
+  '@polygonlabs/maticjs@4.1.0(ethers@5.8.0)':
     dependencies:
       '@ethereumjs/mpt': 10.1.2
       '@ethereumjs/rlp': 10.1.2
       '@noble/hashes': 2.2.0
-      '@polygonlabs/verror': 1.2.0
+      '@polygonlabs/verror': 1.2.2
     optionalDependencies:
       ethers: 5.8.0
     transitivePeerDependencies:
       - supports-color
 
-  '@polygonlabs/verror@1.2.0': {}
+  '@polygonlabs/verror@1.2.2': {}
 
   '@prisma/instrumentation@7.2.0(@opentelemetry/api@1.9.0)':
     dependencies:

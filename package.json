@@ -58,9 +58,9 @@
   },
   "dependencies": {
     "@asteasolutions/zod-to-openapi": "^8.4.1",
-    "@polygonlabs/logger": "^4.0.0",
-    "@polygonlabs/maticjs": "^4.0.0",
-    "@polygonlabs/verror": "^1.2.0",
+    "@polygonlabs/logger": "^4.0.1",
+    "@polygonlabs/maticjs": "^4.1.0",
+    "@polygonlabs/verror": "^1.2.2",
     "@scalar/express-api-reference": "^0.8.45",
     "@sentry/node": "^10.39.0",
     "@t3-oss/env-core": "^0.13.10",
