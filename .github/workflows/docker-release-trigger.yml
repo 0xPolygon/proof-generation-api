@@ -37,7 +37,7 @@ jobs:
       should_build: ${{ steps.docker-test.outputs.should_build }}
     steps:
       - id: docker-test
-        uses: 0xPolygon/pipelines/.github/actions/docker-test@008d93fce3af3bc2528955a7f19e050294eb5501 # main
+        uses: 0xPolygon/pipelines/.github/actions/docker-test@d50c56932587db8d39504abc59e19a4a2c1122b5 # main
         with:
           tag: ${{ inputs.tag || '' }}
           test_vars: AMOY_RPC ETHEREUM_RPC MATIC_RPC SEPOLIA_RPC
