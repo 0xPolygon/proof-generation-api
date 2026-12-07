@@ -4,17 +4,18 @@ on:
   pull_request:
     branches: [master]
 
-permissions:
-  contents: read
+permissions: {}
 
 jobs:
   ci:
     name: CI - lint / typecheck / test
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     env:
       AMOY_RPC: '["https://rpc.polygon.tools/internal/evm/80002?token=${{ secrets.ERPC_CLIENT_TOKEN }}"]'
       ETHEREUM_RPC: '["https://rpc.polygon.tools/internal/evm/1?token=${{ secrets.ERPC_CLIENT_TOKEN }}"]'
       MATIC_RPC: '["https://rpc.polygon.tools/internal/evm/137?token=${{ secrets.ERPC_CLIENT_TOKEN }}"]'
       SEPOLIA_RPC: '["https://rpc.polygon.tools/internal/evm/11155111?token=${{ secrets.ERPC_CLIENT_TOKEN }}"]'
     steps:
-      - uses: 0xPolygon/pipelines/.github/actions/ci@main
+      - uses: 0xPolygon/pipelines/.github/actions/ci@008d93fce3af3bc2528955a7f19e050294eb5501 # main
