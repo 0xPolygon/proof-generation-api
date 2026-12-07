@@ -18,4 +18,4 @@ jobs:
       MATIC_RPC: '["https://rpc.polygon.tools/internal/evm/137?token=${{ secrets.ERPC_CLIENT_TOKEN }}"]'
       SEPOLIA_RPC: '["https://rpc.polygon.tools/internal/evm/11155111?token=${{ secrets.ERPC_CLIENT_TOKEN }}"]'
     steps:
-      - uses: 0xPolygon/pipelines/.github/actions/ci@008d93fce3af3bc2528955a7f19e050294eb5501 # main
+      - uses: 0xPolygon/pipelines/.github/actions/ci@d50c56932587db8d39504abc59e19a4a2c1122b5 # main
