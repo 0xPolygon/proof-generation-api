@@ -1,5 +1,11 @@
 # proof-generation-api
 
+## 2.1.3
+
+### Patch Changes
+
+- [#112](https://github.com/0xPolygon/proof-generation-api/pull/112) [`a8a0298`](https://github.com/0xPolygon/proof-generation-api/commit/a8a0298bb159f9309fc828b58717f335f6068623) Thanks [@MaximusHaximus](https://github.com/MaximusHaximus)! - Run on `@polygonlabs/maticjs` 4.1.0, which validates every contract read against the contract's ABI, and on `@polygonlabs/verror` 1.2.2 and `@polygonlabs/logger` 4.0.1, which keep RPC credentials out of logged and returned errors. Proof responses are unchanged.
+
 ## 2.1.2
 
 ### Patch Changes
