@@ -7,7 +7,7 @@ updates:
   - package-ecosystem: github-actions
     directories: ['/']
     schedule: { interval: monthly }
-    cooldown: { default-days: 7 }
+    cooldown: { default-days: 14 }
     groups:
       # Every action, first- and third-party, major versions included, arrives in this one
       # pull request. The shared pipelines repository is the exception: it keeps third-party
@@ -23,7 +23,7 @@ updates:
     versioning-strategy: lockfile-only
     open-pull-requests-limit: 5
     cooldown:
-      default-days: 7
+      default-days: 14
       semver-major-days: 90
       exclude: ['@polygonlabs/*', '@maticnetwork/*', '@agglayer/*', '@0xsequence/*', '@0xtrails/*']
     groups:
