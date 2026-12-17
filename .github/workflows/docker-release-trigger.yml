@@ -48,6 +48,8 @@ jobs:
     permissions:
       contents: read
       id-token: write
+      # Lets the release workflow read this repository's deployment environment settings.
+      actions: read
     uses: 0xPolygon/pipelines/.github/workflows/apps-docker-release.yml@main
     with:
       image_name: ${{ needs.test.outputs.image_name }}
